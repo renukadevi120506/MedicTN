@@ -1,0 +1,130 @@
+[
+  {
+    "id": "S001",
+    "kind": "scheme",
+    "name": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+    "summary": "Tamil Nadu government health insurance scheme that gives cashless treatment to eligible families at empanelled government and private hospitals.",
+    "details": [
+      "Eligibility as reported: Tamil Nadu resident, annual family income below Rs 1.2 lakh, and name on the family ration card.",
+      "Reports say some groups, such as families with a differently-abled member and Sri Lankan refugees with migration certificates, have no income limit.",
+      "Cover is on a family-floater basis: up to Rs 5 lakh per family per year in the sources checked.",
+      "On 19 August 2026 the Chief Minister announced an increase of the annual cover to Rs 25 lakh per family.",
+      "The scheme is run with United India Insurance.",
+      "This directory does not record which hospitals are empanelled. Check the official CMCHIS hospital list or the hospital's insurance desk."
+    ],
+    "status_note": "Sources checked on 30 November 2026 did not confirm an effective date for the Rs 25 lakh cover, so confirm which limit applies on the date of admission.",
+    "source_url": "https://www.myscheme.gov.in/schemes/cmchis",
+    "other_sources": [
+      "https://www.dtnext.in/explainer/how-to-apply-for-tamil-nadu-cms-comprehensive-health-insurance-scheme-eligibility-documents-and-process",
+      "https://happyinsurance.in/government-schemes/cmchis/"
+    ],
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "S002",
+    "kind": "scheme",
+    "name": "Ayushman Bharat PM-JAY (Pradhan Mantri Jan Arogya Yojana)",
+    "summary": "Central government health protection scheme that gives cashless hospital cover of up to Rs 5 lakh per family per year for secondary and tertiary inpatient care.",
+    "details": [
+      "Launched on 23 September 2018 for economically vulnerable families identified under the scheme's criteria. Eligibility can be checked on the official PM-JAY website.",
+      "It covers inpatient hospitalisation only.",
+      "Since 2024, all citizens aged 70 years and above are eligible regardless of income through the Ayushman Vay Vandana card, with Rs 5 lakh cover on a family basis.",
+      "Seniors aged 70 and above in families already covered get an additional top-up of up to Rs 5 lakh per year for themselves.",
+      "Enrolment of eligible seniors is application-based, and Aadhaar-based e-KYC is mandatory.",
+      "This directory does not record which hospitals are empanelled. Check the hospital list on the official PM-JAY website."
+    ],
+    "status_note": "",
+    "source_url": "https://mohfw.gov.in/press-info/7914",
+    "other_sources": [
+      "https://www.nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf",
+      "https://pmjay.gov.in/"
+    ],
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "S003",
+    "kind": "scheme",
+    "name": "Makkalai Thedi Maruthuvam (MTM)",
+    "summary": "Tamil Nadu government programme for managing non-communicable diseases through field-level health workers.",
+    "details": [
+      "It is delivered by field-level women health volunteers, physiotherapists, palliative nurses and mid-level health providers.",
+      "The state's 2023-24 health policy note says it had crossed one crore beneficiaries.",
+      "Ask the local primary health centre how to get services in your area."
+    ],
+    "status_note": "",
+    "source_url": "https://financedept.tn.gov.in/en/my-documents/2020/07/19_hfw_e_pn_2023_24.pdf",
+    "other_sources": [
+      "https://www.inkl.com/news/stalin-flags-off-188-new-ambulances"
+    ],
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "V001",
+    "kind": "service",
+    "name": "108 emergency ambulance",
+    "summary": "108 is Tamil Nadu's emergency ambulance service. In a medical emergency, call 108 first instead of searching for a hospital.",
+    "details": [
+      "The state runs a 108 call centre for emergency ambulance requests."
+    ],
+    "status_note": "",
+    "source_url": "https://www.dtnext.in/news/tamilnadu/cm-vijay-reviews-108-emergency-response-network-assesses-monsoon-readiness",
+    "other_sources": [],
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "V002",
+    "kind": "service",
+    "name": "104 health helpline",
+    "summary": "104 is a Tamil Nadu helpline for health-related information and assistance.",
+    "details": [
+      "It was described as a 24-hour service that works as a directory of the nearest government health centres, blood banks, eye banks and speciality treatment centres.",
+      "Trained doctors, psychologists and paramedics give health advice and counselling.",
+      "It can also be used for complaints about government health facilities and the 108 service, and for organ donation information."
+    ],
+    "status_note": "The service description comes from an older interview with the Tamil Nadu Health Systems Project, so confirm services by calling 104.",
+    "source_url": "https://citizenmatters.in/?p=20196",
+    "other_sources": [
+      "https://www.dtnext.in/news/tamilnadu/cm-vijay-reviews-108-emergency-response-network-assesses-monsoon-readiness"
+    ],
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "V003",
+    "kind": "service",
+    "name": "102 ambulance and helpline for pregnant women",
+    "summary": "102 is a Tamil Nadu ambulance service for pregnant women.",
+    "details": [
+      "A 102 helpline was launched to monitor high-risk pregnancies and give medical guidance to pregnant women."
+    ],
+    "status_note": "Part of this description comes from an older news report, so confirm services by calling 102.",
+    "source_url": "https://www.dtnext.in/amp/story/news/tamilnadu/helpline-number-102-launched-to-help-reduce-maternal-mortality-rate-in-tn-799942",
+    "other_sources": [
+      "https://www.dtnext.in/news/tamilnadu/cm-vijay-reviews-108-emergency-response-network-assesses-monsoon-readiness"
+    ],
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "V004",
+    "kind": "service",
+    "name": "14416 mental health support helpline",
+    "summary": "14416 is a mental health support helpline listed among Tamil Nadu's health helplines.",
+    "details": [
+      "It was listed alongside the 104 and 102 helplines in a 2026 briefing on the state's emergency response network."
+    ],
+    "status_note": "Confirm services and timings by calling 14416.",
+    "source_url": "https://www.dtnext.in/news/tamilnadu/cm-vijay-reviews-108-emergency-response-network-assesses-monsoon-readiness",
+    "other_sources": [],
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "V005",
+    "kind": "service",
+    "name": "155377 free mortuary ambulance",
+    "summary": "155377 is the number listed for free mortuary ambulance services in Tamil Nadu.",
+    "details": [],
+    "status_note": "Confirm availability by calling 155377.",
+    "source_url": "https://www.dtnext.in/news/tamilnadu/cm-vijay-reviews-108-emergency-response-network-assesses-monsoon-readiness",
+    "other_sources": [],
+    "last_checked": "2026-11-30"
+  }
+]

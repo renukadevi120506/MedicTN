@@ -1,0 +1,8 @@
+flask
+google-genai
+qdrant-client
+python-dotenv
+flask-sqlalchemy
+flask-login
+google-auth
+requests

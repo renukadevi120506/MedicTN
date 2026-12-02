@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedicTN | SEVILI</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><b class="logo">♥ Medic<span>TN</span></b><div class="hbtns"><span id="who"></span><button id="authBtn" class="btn ghost" hidden>Log out</button><button id="newChat" class="btn ghost">New chat</button><a class="btn red" href="tel:108">Call 108</a></div></header>
+<main>
+<section id="hero">
+ <div class="left">
+  <h1><b>Ask SEVILI:</b> Your guide to hospitals in Tamil Nadu</h1>
+  <p class="tag">SEVILI is the MedicTN AI assistant. It shares hospital, scheme and helpline information, not medical advice.</p>
+  <div class="pills">
+   <a class="pill" href="#finder">Find hospitals by specialty ›</a>
+   <a class="pill" href="#nearby">Hospitals near me ›</a>
+   <button class="pill" data-q="What is CMCHIS and who is eligible?">What is CMCHIS? ›</button>
+   <button class="pill" data-q="What are the emergency and health helpline numbers in Tamil Nadu?">Helpline numbers ›</button>
+  </div>
+  <div id="chat" aria-live="polite"></div>
+  <form id="form"><input id="q" autocomplete="off" placeholder="Ask SEVILI about hospitals, schemes or helplines…" maxlength="300"><button class="send" aria-label="Send">➤</button></form>
+ </div>
+ <div class="mascot"><div class="bubble">Hi, I'm SEVILI!<br>How can I help you?</div><img class="bot" src="/sevili.png" alt="SEVILI, the MedicTN AI assistant"></div>
+</section>
+<section class="cards">
+ <div class="card" id="guide"><h2>Which specialist should I see?</h2><p class="sub">The kind of doctor usually involved. This is not a diagnosis: a doctor must examine you.</p>
+  <div class="warn"><b>Call 108 now</b> for severe chest pain, trouble breathing, heavy bleeding, fainting, sudden weakness or slurred speech, a seizure or a serious injury.</div>
+  <div class="row"><select id="concern"></select></div><div id="guideOut"></div></div>
+ <div class="card" id="finder"><h2>Find by specialty</h2><p class="sub">Hospitals that list a specialty, 3 at a time. This is not a quality ranking.</p>
+  <div class="row"><select id="spec"></select><select id="specCity"><option value="">All cities</option></select><button id="specBtn" class="btn">Find</button></div><div id="specOut"></div></div>
+ <div class="card" id="nearby"><h2>Hospitals near me</h2><p class="sub">Uses your location only for this search. It is not saved. In an emergency, call 108.</p>
+  <div class="row"><select id="nearType"><option value="">All types</option><option value="government">Government</option><option value="private">Private</option></select><button id="nearBtn" class="btn">Use my location</button></div><div id="nearOut"></div></div>
+</section>
+</main>
+<footer>AI-generated information may be inaccurate. Hospital and scheme details can change, so confirm with the hospital or official source. For emergencies, call 108.</footer>
+<script src="/chat.js"></script></body></html>

@@ -1,0 +1,14 @@
+[
+ {"concern":"Heart and blood pressure","label":"Cardiology","specialty":"cardiology","note":"Cardiologists look after the heart and blood vessels."},
+ {"concern":"Brain and nerves","label":"Neurology","specialty":"neurology","note":"Neurologists look after the brain and the nervous system."},
+ {"concern":"Bones, joints and muscles","label":"Orthopaedics","specialty":"orthopaedics","note":"Orthopaedic doctors look after bones, joints and muscles."},
+ {"concern":"Children's health","label":"Paediatrics","specialty":"paediatrics","note":"Paediatricians look after babies, children and teenagers."},
+ {"concern":"Pregnancy and women's health","label":"Maternity care","specialty":"maternity","note":"Maternity and women's health teams look after pregnancy, birth and women's health."},
+ {"concern":"Eyes and vision","label":"Ophthalmology","specialty":"ophthalmology","note":"Ophthalmologists look after the eyes and vision."},
+ {"concern":"Kidney health","label":"Nephrology","specialty":"nephrology","note":"Nephrologists look after the kidneys."},
+ {"concern":"Stomach and digestion","label":"Gastroenterology","specialty":"gastroenterology","note":"Gastroenterologists look after the stomach, intestines and digestion."},
+ {"concern":"Liver health","label":"Liver care","specialty":"liver care","note":"Liver specialists look after the liver."},
+ {"concern":"Cancer care","label":"Oncology","specialty":"oncology","note":"Oncologists look after the diagnosis and care of cancer."},
+ {"concern":"Organ transplant","label":"Transplant services","specialty":"transplant","note":"Transplant teams look after organ transplant care."},
+ {"concern":"Serious injury or accident","label":"Trauma care","specialty":"trauma","note":"Call 108 first. Trauma teams look after serious injuries."}
+]

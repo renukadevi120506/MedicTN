@@ -1,0 +1,1254 @@
+[
+  {
+    "id": "H001",
+    "name": "Apollo Hospitals, Greams Road",
+    "city": "Chennai",
+    "type": "Private / multispeciality",
+    "address": "Greams Lane, 21 Greams Road, Thousand Lights, Chennai 600006",
+    "specialties": [
+      "Cardiac sciences",
+      "oncology",
+      "neurosciences",
+      "gastroenterology",
+      "orthopaedics"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "044 2829 0200",
+    "website": "https://apollohospitals.com",
+    "source_url": "https://apollohospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "oncology",
+      "neurology",
+      "gastroenterology",
+      "orthopaedics"
+    ],
+    "lat": 12.952056,
+    "lng": 80.137278
+  },
+  {
+    "id": "H002",
+    "name": "MIOT International",
+    "city": "Chennai",
+    "type": "Private / multispeciality",
+    "address": "4/112 Mount Poonamallee Road, Manapakkam, Chennai 600089",
+    "specialties": [
+      "Orthopaedics",
+      "trauma",
+      "cardiac care",
+      "liver & kidney care",
+      "cancer care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "044 4200 2288; Emergency: 105710",
+    "website": "https://miotinternational.com",
+    "source_url": "https://miotinternational.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "orthopaedics",
+      "trauma",
+      "cardiology",
+      "liver care",
+      "nephrology",
+      "oncology"
+    ],
+    "lat": 13.021181,
+    "lng": 80.185841
+  },
+  {
+    "id": "H003",
+    "name": "SIMS Hospitals",
+    "city": "Chennai",
+    "type": "Private / multispeciality",
+    "address": "No. 1, Jawaharlal Nehru Road, Vadapalani, Chennai 600026",
+    "specialties": [
+      "Cardiology",
+      "neurosciences",
+      "orthopaedics",
+      "critical care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "044 2000 2001",
+    "website": "https://simshospitals.com",
+    "source_url": "https://simshospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "neurology",
+      "orthopaedics",
+      "critical care"
+    ],
+    "lat": 13.056183,
+    "lng": 80.247833
+  },
+  {
+    "id": "H004",
+    "name": "Dr. Rela Institute & Medical Centre",
+    "city": "Chennai",
+    "type": "Private / multispeciality",
+    "address": "7, CLC Works Road, Chromepet, Chennai 600044",
+    "specialties": [
+      "Liver disease & transplant",
+      "paediatrics",
+      "cardiac sciences",
+      "critical care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "044 6666 7777",
+    "website": "https://relainstitute.com",
+    "source_url": "https://relainstitute.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "liver care",
+      "transplant",
+      "paediatrics",
+      "cardiology",
+      "critical care"
+    ],
+    "lat": 12.953996,
+    "lng": 80.137175
+  },
+  {
+    "id": "H005",
+    "name": "Sri Ramachandra Medical Centre",
+    "city": "Chennai",
+    "type": "Private / teaching hospital",
+    "address": "1, Sri Ramachandra Nagar, Porur, Chennai 600116",
+    "specialties": [
+      "Multispeciality care",
+      "transplant services",
+      "diagnostics",
+      "rehabilitation"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "044 4001 2345",
+    "website": "https://sriramachandra.edu.in",
+    "source_url": "https://sriramachandra.edu.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "transplant",
+      "diagnostics",
+      "rehabilitation"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "H006",
+    "name": "MGM Healthcare",
+    "city": "Chennai",
+    "type": "Private / multispeciality",
+    "address": "Nelson Manickam Road, Aminjikarai, Chennai",
+    "specialties": [
+      "Cardiac sciences",
+      "neurosciences",
+      "organ transplant",
+      "critical care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://mgmhealthcare.in",
+    "source_url": "https://mgmhealthcare.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "neurology",
+      "transplant",
+      "critical care"
+    ],
+    "lat": 13.070952,
+    "lng": 80.221728
+  },
+  {
+    "id": "H007",
+    "name": "Fortis Malar Hospital / MGM Malar",
+    "city": "Chennai",
+    "type": "Private / multispeciality",
+    "address": "52, 1st Main Road, Gandhi Nagar, Adyar, Chennai 600020",
+    "specialties": [
+      "Cardiac sciences",
+      "neurosciences",
+      "orthopaedics",
+      "women & child care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "044 4289 2222 (directory listing)",
+    "website": "https://mgmhealthcare.in",
+    "source_url": "https://mgmhealthcare.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "neurology",
+      "orthopaedics",
+      "maternity"
+    ],
+    "lat": 13.010176,
+    "lng": 80.2587
+  },
+  {
+    "id": "H008",
+    "name": "Dr. Mehta's Hospitals",
+    "city": "Chennai",
+    "type": "Private / multispeciality",
+    "address": "No. 2/1, McNichols Road, Chetpet, Chennai 600031",
+    "specialties": [
+      "Paediatrics",
+      "maternity",
+      "nephrology",
+      "critical care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "044 4227 1001",
+    "website": "https://mehtahospitals.com",
+    "source_url": "https://mehtahospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "paediatrics",
+      "maternity",
+      "nephrology",
+      "critical care"
+    ],
+    "lat": 13.070881,
+    "lng": 80.241794
+  },
+  {
+    "id": "H009",
+    "name": "Billroth Hospitals",
+    "city": "Chennai",
+    "type": "Private / multispeciality",
+    "address": "Shenoy Nagar / R.A. Puram, Chennai",
+    "specialties": [
+      "General medicine",
+      "surgery",
+      "cardiology",
+      "orthopaedics"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://billrothhospitals.com",
+    "source_url": "https://billrothhospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery",
+      "cardiology",
+      "orthopaedics"
+    ],
+    "lat": 13.075743,
+    "lng": 80.227259
+  },
+  {
+    "id": "H010",
+    "name": "Vijaya Hospital",
+    "city": "Chennai",
+    "type": "Private / multispeciality",
+    "address": "180, NSK Salai, Vadapalani, Chennai 600026",
+    "specialties": [
+      "General medicine",
+      "surgery",
+      "cardiology",
+      "orthopaedics"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://vijayahospital.org",
+    "source_url": "https://vijayahospital.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery",
+      "cardiology",
+      "orthopaedics"
+    ],
+    "lat": 13.047583,
+    "lng": 80.206972
+  },
+  {
+    "id": "H011",
+    "name": "Rajiv Gandhi Government General Hospital",
+    "city": "Chennai",
+    "type": "Government / teaching hospital",
+    "address": "E.V.R. Periyar Salai, Park Town, Chennai 600003",
+    "specialties": [
+      "Tertiary general medicine",
+      "surgery",
+      "emergency and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "044 2530 5112",
+    "website": "https://mmc.tn.gov.in",
+    "source_url": "https://mmc.tn.gov.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery",
+      "emergency"
+    ],
+    "lat": 13.080608,
+    "lng": 80.277331
+  },
+  {
+    "id": "H012",
+    "name": "Government Stanley Medical College Hospital",
+    "city": "Chennai",
+    "type": "Government / teaching hospital",
+    "address": "Old Jail Road, Royapuram, Chennai 600001",
+    "specialties": [
+      "General medicine",
+      "surgery",
+      "trauma and specialty services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://stanleymedicalcollege.ac.in",
+    "source_url": "https://stanleymedicalcollege.ac.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery",
+      "trauma"
+    ],
+    "lat": 13.10429,
+    "lng": 80.293612
+  },
+  {
+    "id": "H013",
+    "name": "Government Kilpauk Medical College Hospital",
+    "city": "Chennai",
+    "type": "Government / teaching hospital",
+    "address": "Kilpauk, Chennai 600010",
+    "specialties": [
+      "General medicine",
+      "surgery",
+      "emergency and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://kmc.tn.gov.in",
+    "source_url": "https://kmc.tn.gov.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery",
+      "emergency"
+    ],
+    "lat": 13.078275,
+    "lng": 80.24388
+  },
+  {
+    "id": "H014",
+    "name": "Government Royapettah Hospital",
+    "city": "Chennai",
+    "type": "Government hospital",
+    "address": "Royapettah, Chennai 600014",
+    "specialties": [
+      "General medicine",
+      "surgery and emergency care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "emergency",
+      "surgery"
+    ],
+    "lat": 13.054491,
+    "lng": 80.26515
+  },
+  {
+    "id": "H015",
+    "name": "Institute of Child Health & Hospital for Children",
+    "city": "Chennai",
+    "type": "Government / paediatric specialty",
+    "address": "Halls Road, Egmore, Chennai 600008",
+    "specialties": [
+      "Paediatrics",
+      "paediatric surgery and child health"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "044 2819 2138",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "paediatrics",
+      "surgery"
+    ],
+    "lat": 13.072832,
+    "lng": 80.257691
+  },
+  {
+    "id": "H016",
+    "name": "PSG Hospitals",
+    "city": "Coimbatore",
+    "type": "Private / teaching hospital",
+    "address": "Avinashi Road, Peelamedu, Coimbatore 641004",
+    "specialties": [
+      "Multispeciality care",
+      "emergency",
+      "diagnostics and teaching services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0422 434 5353",
+    "website": "https://psghospitals.com",
+    "source_url": "https://psghospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "emergency",
+      "diagnostics"
+    ],
+    "lat": 11.01884,
+    "lng": 77.007314
+  },
+  {
+    "id": "H017",
+    "name": "Kovai Medical Center and Hospital (KMCH)",
+    "city": "Coimbatore",
+    "type": "Private / multispeciality",
+    "address": "Avinashi Road, Coimbatore 641014",
+    "specialties": [
+      "Cardiac care",
+      "neurosciences",
+      "oncology",
+      "transplant and multispeciality care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://kmchhospitals.com",
+    "source_url": "https://kmchhospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "neurology",
+      "oncology",
+      "transplant"
+    ],
+    "lat": 11.001812,
+    "lng": 76.962842
+  },
+  {
+    "id": "H018",
+    "name": "G. Kuppuswamy Naidu Memorial Hospital (GKNM)",
+    "city": "Coimbatore",
+    "type": "Private / multispeciality",
+    "address": "Pappanaickenpalayam, Coimbatore 641037",
+    "specialties": [
+      "Cardiology",
+      "oncology",
+      "nephrology",
+      "general and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://gknmhospital.org",
+    "source_url": "https://gknmhospital.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "oncology",
+      "nephrology"
+    ],
+    "lat": 11.011836,
+    "lng": 76.980601
+  },
+  {
+    "id": "H019",
+    "name": "Sri Ramakrishna Hospital",
+    "city": "Coimbatore",
+    "type": "Private / multispeciality",
+    "address": "395, Sarojini Naidu Road, Sidhapudur, Coimbatore 641044",
+    "specialties": [
+      "Cardiac sciences",
+      "neurosciences",
+      "orthopaedics",
+      "general medicine"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://sriramakrishnahospital.com",
+    "source_url": "https://sriramakrishnahospital.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "neurology",
+      "orthopaedics",
+      "general medicine"
+    ],
+    "lat": 11.023667,
+    "lng": 76.976515
+  },
+  {
+    "id": "H020",
+    "name": "Royal Care Super Speciality Hospital",
+    "city": "Coimbatore",
+    "type": "Private / multispeciality",
+    "address": "Neelambur, Coimbatore",
+    "specialties": [
+      "Cardiac care",
+      "neurosciences",
+      "oncology",
+      "organ transplant and critical care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://royalcarehospital.in",
+    "source_url": "https://royalcarehospital.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "neurology",
+      "oncology",
+      "transplant",
+      "critical care"
+    ],
+    "lat": 11.001812,
+    "lng": 76.962842
+  },
+  {
+    "id": "H021",
+    "name": "Coimbatore Medical College Hospital",
+    "city": "Coimbatore",
+    "type": "Government / teaching hospital",
+    "address": "Avinashi Road, Coimbatore 641018",
+    "specialties": [
+      "Tertiary general and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine"
+    ],
+    "lat": 10.996419,
+    "lng": 76.970196
+  },
+  {
+    "id": "H022",
+    "name": "Government ESI Medical College & Hospital",
+    "city": "Coimbatore",
+    "type": "Government / ESI teaching hospital",
+    "address": "Varadharajapuram, Singanallur, Coimbatore",
+    "specialties": [
+      "General medicine",
+      "surgery and ESI healthcare services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://esic.gov.in",
+    "source_url": "https://esic.gov.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery"
+    ],
+    "lat": 11.012469,
+    "lng": 77.039119
+  },
+  {
+    "id": "H023",
+    "name": "Apollo Speciality Hospitals",
+    "city": "Madurai",
+    "type": "Private / multispeciality",
+    "address": "80 Feet Road, Deputy Collector Colony, K.K. Nagar, Madurai 625020",
+    "specialties": [
+      "Cardiac care",
+      "critical care",
+      "surgery and multispeciality services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0452 258 0892 (directory listing)",
+    "website": "https://apollohospitals.com",
+    "source_url": "https://apollohospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "critical care",
+      "surgery"
+    ],
+    "lat": 9.928176,
+    "lng": 78.149215
+  },
+  {
+    "id": "H024",
+    "name": "Meenakshi Mission Hospital & Research Centre",
+    "city": "Madurai",
+    "type": "Private / multispeciality",
+    "address": "Lake Area, Melur Road, Madurai",
+    "specialties": [
+      "Cardiac sciences",
+      "neurosciences",
+      "oncology",
+      "transplant and trauma care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://mmhrc.in",
+    "source_url": "https://mmhrc.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "neurology",
+      "oncology",
+      "trauma",
+      "transplant"
+    ],
+    "lat": 9.972066,
+    "lng": 78.165221
+  },
+  {
+    "id": "H025",
+    "name": "Vadamalayan Hospitals",
+    "city": "Madurai",
+    "type": "Private / multispeciality",
+    "address": "9A, Vallabai Road, Chokkikulam, Madurai",
+    "specialties": [
+      "General medicine",
+      "surgery",
+      "cardiology",
+      "orthopaedics"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://vadamalayanhospitals.com",
+    "source_url": "https://vadamalayanhospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery",
+      "cardiology",
+      "orthopaedics"
+    ],
+    "lat": 9.942823,
+    "lng": 78.129975
+  },
+  {
+    "id": "H026",
+    "name": "Aravind Eye Hospital",
+    "city": "Madurai",
+    "type": "Private / eye specialty",
+    "address": "1, Anna Nagar, Madurai 625020",
+    "specialties": [
+      "Ophthalmology",
+      "eye surgery and vision care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://aravind.org",
+    "source_url": "https://aravind.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "ophthalmology",
+      "surgery"
+    ],
+    "lat": 9.913978,
+    "lng": 78.124939
+  },
+  {
+    "id": "H027",
+    "name": "Government Rajaji Hospital",
+    "city": "Madurai",
+    "type": "Government / teaching hospital",
+    "address": "Panagal Road, Alwarpuram, Madurai 625020",
+    "specialties": [
+      "Tertiary general medicine",
+      "surgery and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery"
+    ],
+    "lat": 9.927087,
+    "lng": 78.130424
+  },
+  {
+    "id": "H028",
+    "name": "Velammal Medical College Hospital & Research Institute",
+    "city": "Madurai",
+    "type": "Private / teaching hospital",
+    "address": "Anuppanadi, Madurai 625009",
+    "specialties": [
+      "Multispeciality care",
+      "emergency and medical education"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://velammalmedicalcollege.edu.in",
+    "source_url": "https://velammalmedicalcollege.edu.in",
+    "last_verified": "",
+    "specialty_tags": [
+      "emergency"
+    ],
+    "lat": 9.926115,
+    "lng": 78.114098
+  },
+  {
+    "id": "H029",
+    "name": "Kauvery Hospital",
+    "city": "Tiruchirappalli",
+    "type": "Private / multispeciality",
+    "address": "No. 1, K.C. Road, Tennur, Tiruchirappalli 620017",
+    "specialties": [
+      "Cardiac care",
+      "emergency",
+      "neurosciences and multispeciality services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0431 407 7777",
+    "website": "https://kauveryhospital.com",
+    "source_url": "https://kauveryhospital.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "emergency",
+      "neurology"
+    ],
+    "lat": 10.816743,
+    "lng": 78.681043
+  },
+  {
+    "id": "H030",
+    "name": "Apollo Speciality Hospitals",
+    "city": "Tiruchirappalli",
+    "type": "Private / multispeciality",
+    "address": "Chennai Bypass Road, Old Palpannai, Tiruchirappalli 620008",
+    "specialties": [
+      "Cardiac care",
+      "critical care and multispeciality services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "080 6297 2767 (central listing)",
+    "website": "https://apollohospitals.com",
+    "source_url": "https://apollohospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "critical care"
+    ],
+    "lat": 10.80708,
+    "lng": 78.711154
+  },
+  {
+    "id": "H031",
+    "name": "KMC Speciality Hospitals",
+    "city": "Tiruchirappalli",
+    "type": "Private / multispeciality",
+    "address": "No. 6, Royal Road, Cantonment, Tiruchirappalli 620001",
+    "specialties": [
+      "General medicine",
+      "surgery and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://kmchospitals.com",
+    "source_url": "https://kmchospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery"
+    ],
+    "lat": 10.802229,
+    "lng": 78.680143
+  },
+  {
+    "id": "H032",
+    "name": "Mahatma Gandhi Memorial Government Hospital",
+    "city": "Tiruchirappalli",
+    "type": "Government / teaching hospital",
+    "address": "K.A.P. Viswanatham Government Medical College campus, Tiruchirappalli",
+    "specialties": [
+      "Tertiary general medicine",
+      "surgery and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery"
+    ],
+    "lat": 10.811343,
+    "lng": 78.677353
+  },
+  {
+    "id": "H033",
+    "name": "Christian Medical College (CMC) Hospital",
+    "city": "Vellore",
+    "type": "Private / teaching hospital",
+    "address": "Ida Scudder Road, Vellore 632004",
+    "specialties": [
+      "Multispeciality tertiary care",
+      "cardiology",
+      "neurology",
+      "oncology and transplant services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0416 228 1000 (main switchboard listing)",
+    "website": "https://cmch-vellore.edu",
+    "source_url": "https://cmch-vellore.edu",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "neurology",
+      "oncology",
+      "transplant"
+    ],
+    "lat": 12.879217,
+    "lng": 79.130012
+  },
+  {
+    "id": "H034",
+    "name": "Naruvi Hospitals",
+    "city": "Vellore",
+    "type": "Private / multispeciality",
+    "address": "12, Chennai–Bengaluru Highway, Collector's Office Road, Vellore 632004",
+    "specialties": [
+      "Multispeciality care",
+      "emergency",
+      "critical care and advanced surgery"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0416 666 1111",
+    "website": "https://naruvihospitals.com",
+    "source_url": "https://naruvihospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "emergency",
+      "critical care",
+      "surgery"
+    ],
+    "lat": 12.934139,
+    "lng": 79.141332
+  },
+  {
+    "id": "H035",
+    "name": "Sri Narayani Hospital & Research Centre",
+    "city": "Vellore",
+    "type": "Private / multispeciality",
+    "address": "Thirumalaikodi, Sripuram, Vellore 632055",
+    "specialties": [
+      "Multispeciality care",
+      "cardiac care",
+      "diagnostics and emergency services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0416 220 6300",
+    "website": "https://srinarayanihospital.org",
+    "source_url": "https://srinarayanihospital.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "emergency",
+      "diagnostics"
+    ],
+    "lat": 12.87385,
+    "lng": 79.088265
+  },
+  {
+    "id": "H036",
+    "name": "Government Vellore Medical College Hospital",
+    "city": "Vellore",
+    "type": "Government / teaching hospital",
+    "address": "Adukkamparai, Vellore 632011",
+    "specialties": [
+      "General medicine",
+      "surgery and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery"
+    ],
+    "lat": 12.907175,
+    "lng": 79.13097
+  },
+  {
+    "id": "H037",
+    "name": "Manipal Hospital",
+    "city": "Salem",
+    "type": "Private / multispeciality",
+    "address": "Dalmia Board, Salem–Bengaluru Highway, Vellakalpatti, Salem 636012",
+    "specialties": [
+      "Multispeciality care",
+      "trauma",
+      "surgery and critical care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "1800 102 4647",
+    "website": "https://manipalhospitals.com",
+    "source_url": "https://manipalhospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "trauma",
+      "critical care",
+      "surgery"
+    ],
+    "lat": 11.703072,
+    "lng": 78.102661
+  },
+  {
+    "id": "H038",
+    "name": "Shanmuga Hospital Limited",
+    "city": "Salem",
+    "type": "Private / multispeciality",
+    "address": "24, Sarada College Road, Salem 636007",
+    "specialties": [
+      "Cardiology",
+      "oncology",
+      "maternity",
+      "paediatrics and critical care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0427 270 6666",
+    "website": "https://shanmugahospital.com",
+    "source_url": "https://shanmugahospital.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "oncology",
+      "maternity",
+      "paediatrics",
+      "critical care"
+    ],
+    "lat": 11.67671,
+    "lng": 78.148329
+  },
+  {
+    "id": "H039",
+    "name": "Kauvery Hospital",
+    "city": "Salem",
+    "type": "Private / multispeciality",
+    "address": "9/50, Trichy Main Road, Seelanaickenpatti, Salem 636201",
+    "specialties": [
+      "Cardiology",
+      "gastroenterology",
+      "critical care and multispeciality services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0427 267 7777",
+    "website": "https://kauveryhospital.com",
+    "source_url": "https://kauveryhospital.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "gastroenterology",
+      "critical care"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "H040",
+    "name": "Government Mohan Kumaramangalam Medical College Hospital",
+    "city": "Salem",
+    "type": "Government / teaching hospital",
+    "address": "Salem 636001",
+    "specialties": [
+      "Tertiary general medicine",
+      "surgery and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery"
+    ],
+    "lat": 11.655198,
+    "lng": 78.158177
+  },
+  {
+    "id": "H041",
+    "name": "Lotus Hospital",
+    "city": "Erode",
+    "type": "Private / multispeciality",
+    "address": "Poondurai Main Road, Kollampalayam / Nadarmedu, Erode 638002",
+    "specialties": [
+      "Multispeciality care",
+      "diagnostics and surgery"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0424 228 2828",
+    "website": "https://lotushospitalerode.com",
+    "source_url": "https://lotushospitalerode.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "surgery",
+      "diagnostics"
+    ],
+    "lat": 11.325949,
+    "lng": 77.730215
+  },
+  {
+    "id": "H042",
+    "name": "CK Medical Center & Hospital",
+    "city": "Erode",
+    "type": "Private / multispeciality",
+    "address": "41, Balasubbarayalu Street, Erode 638001",
+    "specialties": [
+      "Multispeciality care",
+      "trauma and critical care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0424 226 9635; 98427 66444",
+    "website": "https://ckmedicalcentre.com",
+    "source_url": "https://ckmedicalcentre.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "trauma",
+      "critical care"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "H043",
+    "name": "Sudha Multispeciality Hospital",
+    "city": "Erode",
+    "type": "Private / multispeciality",
+    "address": "162/181, Perundurai Road, Edayankattuvalasu, Erode 638011",
+    "specialties": [
+      "Multispeciality care",
+      "fertility and mother & child care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0424 245 4545",
+    "website": "https://sudhahospitals.com",
+    "source_url": "https://sudhahospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "maternity",
+      "fertility"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "H044",
+    "name": "IRT Perundurai Medical College Hospital",
+    "city": "Erode",
+    "type": "Government / teaching hospital",
+    "address": "Perundurai, Erode district",
+    "specialties": [
+      "General medicine",
+      "surgery and teaching hospital services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery"
+    ],
+    "lat": 11.490528,
+    "lng": 77.350527
+  },
+  {
+    "id": "H045",
+    "name": "Srikamatchi Medical Centre",
+    "city": "Thanjavur",
+    "type": "Private / multispeciality",
+    "address": "37, Trichy Main Road, near Serfoji College, Thanjavur 613005",
+    "specialties": [
+      "Multispeciality care",
+      "diagnostics and surgery"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "94987 79498",
+    "website": "",
+    "source_url": "",
+    "last_verified": "",
+    "specialty_tags": [
+      "surgery",
+      "diagnostics"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "H046",
+    "name": "Thanjavur Medical College Hospital",
+    "city": "Thanjavur",
+    "type": "Government / teaching hospital",
+    "address": "Thanjavur Medical College campus, Thanjavur 613004",
+    "specialties": [
+      "Tertiary general medicine",
+      "surgery and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery"
+    ],
+    "lat": 10.758919,
+    "lng": 79.106844
+  },
+  {
+    "id": "H047",
+    "name": "Dr. TVS Multispeciality Hospital",
+    "city": "Thanjavur",
+    "type": "Private / multispeciality",
+    "address": "1, Nagai Road, Cholan Nagar, Thanjavur 613001",
+    "specialties": [
+      "Multispeciality care",
+      "emergency",
+      "diagnostics and surgery"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "99947 16276",
+    "website": "",
+    "source_url": "",
+    "last_verified": "",
+    "specialty_tags": [
+      "emergency",
+      "surgery",
+      "diagnostics"
+    ],
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "H048",
+    "name": "Shifa Hospitals",
+    "city": "Tirunelveli",
+    "type": "Private / multispeciality",
+    "address": "82, Kailasapuram Middle Street, near Junction Flyover, Tirunelveli 627001",
+    "specialties": [
+      "Cardiology",
+      "nephrology",
+      "neurology",
+      "maternity and multispeciality care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "94421 39292",
+    "website": "https://shifahospitals.com",
+    "source_url": "https://shifahospitals.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "nephrology",
+      "neurology",
+      "maternity"
+    ],
+    "lat": 8.727898,
+    "lng": 77.71035
+  },
+  {
+    "id": "H049",
+    "name": "Kauvery Hospital",
+    "city": "Tirunelveli",
+    "type": "Private / multispeciality",
+    "address": "110E, 20/1, N Bypass Road, Vannarpettai, Tirunelveli 627003",
+    "specialties": [
+      "Multispeciality care",
+      "cardiac sciences and liver-related services"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "0462 400 6000",
+    "website": "https://kauveryhospital.com",
+    "source_url": "https://kauveryhospital.com",
+    "last_verified": "",
+    "specialty_tags": [
+      "cardiology",
+      "liver care"
+    ],
+    "lat": 8.733606,
+    "lng": 77.723111
+  },
+  {
+    "id": "H050",
+    "name": "Tirunelveli Medical College Hospital",
+    "city": "Tirunelveli",
+    "type": "Government / teaching hospital",
+    "address": "Palayamkottai, Tirunelveli 627011",
+    "specialties": [
+      "Tertiary general medicine",
+      "surgery and specialty care"
+    ],
+    "facilities": [],
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tnhealth.org",
+    "source_url": "https://tnhealth.org",
+    "last_verified": "",
+    "specialty_tags": [
+      "general medicine",
+      "surgery"
+    ],
+    "lat": 8.711929,
+    "lng": 77.75074
+  }
+]

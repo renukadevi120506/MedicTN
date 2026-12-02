@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in | MedicTN</title><link rel="stylesheet" href="/login.css"></head>
+<body>
+<main class="lwrap">
+ <section class="lhero">
+  <img class="lbot" src="/sevili.png" alt="SEVILI, the MedicTN AI assistant">
+  <h1>Meet SEVILI</h1>
+  <p>Your guide to hospitals, health schemes and helplines in Tamil Nadu. Sign in to start chatting.</p>
+ </section>
+ <section class="lcard">
+  <b class="logo">♥ Medic<span>TN</span></b>
+  <ol class="steps"><li id="s1" class="on">1 Google</li><li id="s2">2 Create login</li><li id="s3">3 Confirm</li></ol>
+
+  <div id="pAuth">
+   <h2>Sign in with Google</h2>
+   <p class="sub">Use your Google account. You will then create a username and password and confirm them, so only you can open your account.</p>
+   <div id="googleButtonDiv"></div>
+   <p id="authErr" class="note"></p>
+  </div>
+
+  <form id="pSetup" hidden>
+   <h2>Create your username and password</h2>
+   <p class="sub">You only do this once. Username: 3-40 letters, numbers or underscores. Password: at least 8 characters.</p>
+   <input id="setU" placeholder="Username" autocomplete="username" required minlength="3" maxlength="40">
+   <div class="pw"><input id="setP" type="password" placeholder="Password" autocomplete="new-password" required minlength="8" maxlength="128"><button type="button" id="tSetP" aria-label="Show or hide password">👁️</button></div>
+   <p id="setupErr" class="note"></p>
+   <button class="btn">Create and continue</button>
+   <button type="button" class="btn ghost back">Use a different Google account</button>
+  </form>
+
+  <form id="pConfirm" hidden>
+   <h2>Confirm it's you</h2>
+   <p class="sub" id="confirmMsg">Enter your username and password to continue.</p>
+   <input id="cU" placeholder="Username" autocomplete="username" required maxlength="40">
+   <div class="pw"><input id="cP" type="password" placeholder="Password" autocomplete="current-password" required maxlength="128"><button type="button" id="tCP" aria-label="Show or hide password">👁️</button></div>
+   <p id="confirmErr" class="note"></p>
+   <button class="btn">Confirm and open SEVILI</button>
+   <button type="button" class="btn ghost back">Use a different Google account</button>
+  </form>
+
+  <p class="fine">SEVILI shares information, not medical advice. In an emergency, call 108.</p>
+ </section>
+</main>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script src="/login.js"></script>
+</body></html>

@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+medictn.db
+instance/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vercel/
+.vscode/
+.DS_Store
+Thumbs.db
