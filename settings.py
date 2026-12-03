@@ -8,7 +8,7 @@ load_dotenv(Path(__file__).resolve().parent / ".env")
 
 class Settings:
     api_key = os.getenv("GEMINI_API_KEY")
-    model_name = os.getenv("MODEL_NAME")
+    model_name = os.getenv("MODEL_NAME", "gemini-3.6-flash")
     embed_model = os.getenv("EMBED_MODEL", "gemini-embedding-001")
     embed_dim = int(os.getenv("EMBED_DIM", "768"))
     collection_name = os.getenv("COLLECTION_NAME", "medictn_hospitals")

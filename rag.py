@@ -1,6 +1,8 @@
 import json
 import math
+import random
 import sys
+import time
 import uuid
 from pathlib import Path
 
@@ -207,11 +209,43 @@ def get_resp(question, city=None):
         return {"answer": "I don't have that information.", "sources": []}
 
     context = "\n\n---\n\n".join(f"[{d['kind'].upper()}]\n{d['text']}" for d in docs)
-    response = _gemini.models.generate_content(
-        model=sett.model_name,
-        contents=f"Context:\n{context}\n\nQuestion: {question}",
-        config=types.GenerateContentConfig(system_instruction=SYSTEM_PROMPT),
-    )
+    
+    max_retries = 2
+    delay = 1.0
+    response = None
+    
+    for attempt in range(max_retries + 1):
+        try:
+            response = _gemini.models.generate_content(
+                model=sett.model_name,
+                contents=f"Context:\n{context}\n\nQuestion: {question}",
+                config=types.GenerateContentConfig(system_instruction=SYSTEM_PROMPT),
+            )
+            break
+        except Exception as e:
+            status_code = getattr(e, "code", None) or getattr(e, "status_code", None)
+            if hasattr(e, "response") and hasattr(e.response, "status_code"):
+                status_code = e.response.status_code
+            
+            # Do not retry 4xx errors (client errors: 400, 401, 403, 429, etc.)
+            if status_code and 400 <= int(status_code) < 500:
+                raise
+            
+            if attempt == max_retries:
+                # Fallback response when Gemini generation remains unavailable after retries
+                sources = [
+                    {"name": d["name"], "city": d.get("city", ""), "kind": d["kind"], "url": d.get("source_url", "")}
+                    for d in docs
+                ]
+                return {
+                    "answer": "SEVILI is currently experiencing high demand or temporary unavailability. Please check the matching hospitals and sources below directly, or try again shortly.",
+                    "sources": sources
+                }
+            
+            sleep_time = delay + random.uniform(0, 0.5)
+            time.sleep(sleep_time)
+            delay *= 2
+
     sources = [
         {"name": d["name"], "city": d.get("city", ""), "kind": d["kind"], "url": d.get("source_url", "")}
         for d in docs
