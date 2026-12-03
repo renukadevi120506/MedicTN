@@ -14,6 +14,10 @@ GOOGLE_CLIENT_ID = os.getenv("GOOGLE_CLIENT_ID", "").strip()
 MAX_TRIES = 5
 
 app = Flask(__name__, static_folder="public", static_url_path="")
+# Configure instance path to a writable directory in serverless environments like Vercel (/tmp)
+if os.getenv("VERCEL"):
+    app.instance_path = "/tmp"
+
 
 db_url = os.getenv("DATABASE_URL", "sqlite:///medictn.db")
 if db_url.startswith("postgres://"):
